@@ -5,7 +5,7 @@
 🌐 **Live Demo:** https://sagdasoliman111-rgb.github.io/work-area/
 ## 📸 Website Preview
 
-![WORK AREA Homepage](home-page.png)
+!![WORK AREA Homepage](home-page.png.png)
 
 ## ✨ Features
 
