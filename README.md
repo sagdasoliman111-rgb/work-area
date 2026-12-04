@@ -3,6 +3,9 @@
 **WORK AREA** is a responsive job search website designed to help users explore job opportunities through a simple and user-friendly interface.
 
 🌐 **Live Demo:** https://sagdasoliman111-rgb.github.io/work-area/
+## 📸 Website Preview
+
+![WORK AREA Homepage](home-page.png)
 
 ## ✨ Features
 
